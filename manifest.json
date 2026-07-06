@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Random Cat Image Replacer",
+  "version": "1.0",
+  "description": "Replaces every image on the current webpage with random cat images.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Replace Images with Cats"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
